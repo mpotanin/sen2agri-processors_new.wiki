@@ -34,24 +34,25 @@ result: OTB folder is placed in root directory
 - `sudo add-apt-repository ppa:ubuntugis/ppa`
 - `sudo apt-get install gdal-bin` (check `gdalinfo --version`)
 - `sudo apt-get install libgdal-dev`
-- `sudo apt install libpython3.8-dev` (check actual python version)
+- `sudo apt install libpython3.8-dev` (!specify actual python version)
 - `sudo apt-get install python-setuptools`
-- export C_INCLUDE_PATH=/usr/include/gdal
-- **export GDAL_DATA=/usr/share/gdal**
-- **export CPLUS_INCLUDE_PATH=/usr/include/gdal**
-- **ogrinfo --version**
-- **python3 -m pip install GDAL==2.4.4** (GDAL VERSION FROM OGRINFO)
-- python3 -m pip install lxml
-- sudo apt-get install libgl1-mesa-dev (OpenGL dev libs)
-- sudo apt-get install freeglut3-dev 
-- sudo apt-get install libboost-all-dev
+- `export C_INCLUDE_PATH=/usr/include/gdal`
+- **`export GDAL_DATA=/usr/share/gdal`**
+- **`export CPLUS_INCLUDE_PATH=/usr/include/gdal`**
+- **`gdalinfo --version`**
+- **`python -m pip install GDAL==2.4.4`** (!specify GDAL version from gdalinfo)
+- `python -m pip install lxml`
+- `sudo apt-get install libgl1-mesa-dev` (OpenGL dev libs)
+- `sudo apt-get install freeglut3-dev` 
+- `sudo apt-get install libboost-all-dev`
 
 ## Clone and Build
-- git clone https://github.com/mpotanin/sen2agri-processors_new
-- . /home/mpotanin/OTB-7.1.0-Linux64/otbenv.profile (sets PATH and path for cmake)
-- cd sen2agri-processors
-- cmake ./CMakeLists.txt
-- make
+- `cd /home/ubuntu`
+- `git clone https://github.com/mpotanin/sen2agri-processors_new`
+- `. /home/mpotanin/OTB-7.1.0-Linux64/otbenv.profile` (sets PATH and path for cmake)
+- `cd sen2agri-processors`
+- `cmake ./CMakeLists.txt`
+- `make`
 
 ## Copy Artifacts into OTB folder:
 - cp otbapp_* /home/mpotanin/OTB-7.1.0-Linux64/lib/otb/applications
