@@ -7,6 +7,14 @@
 - `sudo add-apt-repository ppa:deadsnakes/ppa`
 - `sudo apt update`
 - `sudo apt install python3.8`
+set `alias python=python3`:
+- `nano ~/.bash_aliases`
+- add line into file: alias python=python3
+- save and exit
+- `source ~/.bash_aliases`
+- check: `python --version`
+
+
 
 ### cmake3x
 ### Orfeo ToolBox 7.1.0
