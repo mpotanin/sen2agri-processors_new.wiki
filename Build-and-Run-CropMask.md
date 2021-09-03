@@ -2,11 +2,11 @@
 
 ## Prerequisites 
 ### python 3.x
-`- sudo apt update`
-`- sudo apt install software-properties-common`
-`- sudo add-apt-repository ppa:deadsnakes/ppa`
-`- sudo apt update`
-`- sudo apt install python3.8`
+- `sudo apt update`
+- `sudo apt install software-properties-common`
+- `sudo add-apt-repository ppa:deadsnakes/ppa`
+- `sudo apt update`
+- `sudo apt install python3.8`
 
 ### cmake3x
 ### Orfeo ToolBox 7.1.0
