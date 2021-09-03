@@ -7,30 +7,35 @@
 - `sudo add-apt-repository ppa:deadsnakes/ppa`
 - `sudo apt update`
 - `sudo apt install python3.8`
-set `alias python=python3`:
-- `nano ~/.bash_aliases`
-- add line into file: alias python=python3
-- save and exit
+- `nano ~/.bash_aliases` (add line "alias python=python3", save and exit nano)
 - `source ~/.bash_aliases`
-- check: `python --version`
 
+Check that python3.x is installed and alias is correct, run: `python --version`
 
 
 ### cmake3x
-### Orfeo ToolBox 7.1.0
+- `sudo apt-get install cmake`
+- `sudo apt-get upgrade`
 
+### Orfeo ToolBox 7.1.0
+- `curl https://www.orfeo-toolbox.org/packages/OTB-7.4.0-Linux64.run`
+- `chmod +x /home/ubuntu/OTB-7.4.0-Linux64.run`
+- `cd /`
+- `/home/ubuntu/OTB-7.4.0-Linux64.run`
+
+result: OTB folder is placed in root directory
 
 ## Install libraries (GDAL, boost, OpenGL  etc)
 - `sudo apt install python3-pip`
-- python3 -m pip install numpy
-- sudo apt-get install -f
-- sudo dpkg --configure -a
-- sudo apt-get install -f
-- sudo add-apt-repository ppa:ubuntugis/ppa
-- sudo apt-get install gdal-bin
-- sudo apt-get install libgdal-dev
-- sudo apt install libpython3.7-dev
-- sudo apt-get install python-setuptools
+- `python3 -m pip install numpy`
+- `sudo apt-get install -f`
+- `sudo dpkg --configure -a`
+- `sudo apt-get install -f`
+- `sudo add-apt-repository ppa:ubuntugis/ppa`
+- `sudo apt-get install gdal-bin` (check `gdalinfo --version`)
+- `sudo apt-get install libgdal-dev`
+- `sudo apt install libpython3.8-dev` (check actual python version)
+- `sudo apt-get install python-setuptools`
 - export C_INCLUDE_PATH=/usr/include/gdal
 - **export GDAL_DATA=/usr/share/gdal**
 - **export CPLUS_INCLUDE_PATH=/usr/include/gdal**
