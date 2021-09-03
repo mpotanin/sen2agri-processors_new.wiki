@@ -2,8 +2,8 @@
 
 ## Prerequisites 
 ### python 3.x
-- sudo apt update
-- sudo apt install software-properties-common
+- `sudo apt update`
+- `sudo apt install software-properties-common`
 - sudo add-apt-repository ppa:deadsnakes/ppa
 - sudo apt update
 - sudo apt install python3.8
@@ -13,7 +13,7 @@
 
 
 ## Install libraries (GDAL, boost, OpenGL  etc)
-- sudo apt install python3-pip
+- `sudo apt install python3-pip`
 - python3 -m pip install numpy
 - sudo apt-get install -f
 - sudo dpkg --configure -a
