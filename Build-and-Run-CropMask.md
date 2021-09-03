@@ -2,6 +2,7 @@
 
 ## Prerequisites 
 - python 3.x
+-- sudo apt update
 - cmake3x
 - Orfeo ToolBox 7.1.0
 
