@@ -63,7 +63,7 @@ Check that python3.x is installed and alias is correct, run: `python --version`
 - `cp bin/* /home/ubuntu/OTB-7.4.0-Linux64/bin`
 
 ## Check
-- `. /home/ubuntu/OTB-7.1.0-Linux64/otbenv.profile`
+- `. /home/ubuntu/OTB-7.4.0-Linux64/otbenv.profile`
 - `otbcli_CropMaskImageClassifier` - help info of app must be printed
 
 # Convert L2A .jp2 files to .tif files
