@@ -50,7 +50,7 @@ result: OTB folder is placed in root directory
 - `cd /home/ubuntu`
 - `git clone https://github.com/mpotanin/sen2agri-processors_new`
 - `. /home/mpotanin/OTB-7.1.0-Linux64/otbenv.profile` (sets PATH and path for cmake)
-- `cd sen2agri-processors`
+- `cd sen2agri-processors_new`
 - `cmake ./CMakeLists.txt`
 - `make`
 
