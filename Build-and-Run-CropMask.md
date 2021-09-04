@@ -1,6 +1,9 @@
 # Install
 
 ## Prerequisites 
+
+### Ubuntu v=20.x/x64
+
 ### python 3.x
 - `sudo apt update`
 - `sudo apt install software-properties-common`
@@ -18,29 +21,29 @@ Check that python3.x is installed and alias is correct, run: `python --version`
 - `sudo apt-get upgrade`
 
 ### Orfeo ToolBox 7.1.0
-- `curl https://www.orfeo-toolbox.org/packages/OTB-7.4.0-Linux64.run`
+- `curl https://www.orfeo-toolbox.org/packages/OTB-7.4.0-Linux64.run --output OTB-7.4.0-Linux64.run`
 - `chmod +x /home/ubuntu/OTB-7.4.0-Linux64.run`
-- `cd /`
-- `/home/ubuntu/OTB-7.4.0-Linux64.run`
+- `./OTB-7.4.0-Linux64.run`
+- `./OTB-7.4.0-Linux64/otbenv.profile`
 
-result: OTB folder is placed in root directory
+! Don't pay attention to warning: ModuleNotFoundError: No module named 'numpy' 
 
 ## Install libraries (GDAL, boost, OpenGL  etc)
 - `sudo apt install python3-pip`
-- `python3 -m pip install numpy`
+- `python -m pip install numpy`
 - `sudo apt-get install -f`
 - `sudo dpkg --configure -a`
 - `sudo apt-get install -f`
 - `sudo add-apt-repository ppa:ubuntugis/ppa`
-- `sudo apt-get install gdal-bin` (check `gdalinfo --version`)
+- `sudo apt-get install gdal-bin` (check gdal is installed ``gdalinfo --version``)
 - `sudo apt-get install libgdal-dev`
 - `sudo apt install libpython3.8-dev` (!specify actual python version)
 - `sudo apt-get install python-setuptools`
 - `export C_INCLUDE_PATH=/usr/include/gdal`
-- **`export GDAL_DATA=/usr/share/gdal`**
-- **`export CPLUS_INCLUDE_PATH=/usr/include/gdal`**
-- **`gdalinfo --version`**
-- **`python -m pip install GDAL==2.4.4`** (!specify GDAL version from gdalinfo)
+- `export GDAL_DATA=/usr/share/gdal`
+- `export CPLUS_INCLUDE_PATH=/usr/include/gdal`
+- `gdalinfo --version`
+- **`python -m pip install GDAL==3.2.1`** (!specify GDAL version from gdalinfo)
 - `python -m pip install lxml`
 - `sudo apt-get install libgl1-mesa-dev` (OpenGL dev libs)
 - `sudo apt-get install freeglut3-dev` 
