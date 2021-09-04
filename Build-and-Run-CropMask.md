@@ -2,7 +2,7 @@
 
 ## Prerequisites 
 
-### Ubuntu v=20.x/x64
+### Ubuntu-x64 >=18.x
 
 ### python 3.x
 - `sudo apt update`
