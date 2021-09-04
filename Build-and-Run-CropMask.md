@@ -52,20 +52,19 @@ Check that python3.x is installed and alias is correct, run: `python --version`
 ## Clone and Build
 - `cd /home/ubuntu`
 - `git clone https://github.com/mpotanin/sen2agri-processors_new`
-- `. /home/mpotanin/OTB-7.1.0-Linux64/otbenv.profile` (sets PATH and path for cmake)
+- `. /home/ubuntu/OTB-7.4.0-Linux64/otbenv.profile` (sets PATH and path for cmake)
 - `cd sen2agri-processors_new`
 - `cmake ./CMakeLists.txt`
 - `make`
 
 ## Copy Artifacts into OTB folder:
-- cp otbapp_* /OTB-7.4.0-Linux64/lib/otb/applications
-- cp lib* /OTB-7.4.0-Linux64/lib
-- cp bin/* /OTB-7.4.0-Linux64/bin
+- `cp otbapp_* /home/ubuntu/OTB-7.4.0-Linux64/lib/otb/applications`
+- `cp lib* /home/ubuntu/OTB-7.4.0-Linux64/lib`
+- `cp bin/* /home/ubuntu/OTB-7.4.0-Linux64/bin`
 
 ## Check
-Установка переменных окружения перед запуском команды классификации:
-- . /home/mpotanin/OTB-7.1.0-Linux64/otbenv.profile
-- запустить в командной строк otbcli_CropMaskImageClassifier - должна появиться подсказка
+- `. /home/ubuntu/OTB-7.1.0-Linux64/otbenv.profile`
+- `otbcli_CropMaskImageClassifier` - help info of app must be printed
 
 # Convert L2A .jp2 files to .tif files
 Нужно запустить скрипт, который конвертирует данные из Jpeg2000 в GeoTIFF.
