@@ -55,10 +55,9 @@ result: OTB folder is placed in root directory
 - `make`
 
 ## Copy Artifacts into OTB folder:
-- cp otbapp_* /home/mpotanin/OTB-7.1.0-Linux64/lib/otb/applications
-- cp lib* /home/mpotanin/OTB-7.1.0-Linux64/lib
-- cp bin/* /home/mpotanin/OTB-7.1.0-Linux64/bin
-- **cp /home/mpotanin/sen2agri-processors_new/CropType/SampleSelection/otbapp_SampleSelectionAgri.so /home/mpotanin/OTB-7.1.0-Linux64/lib/otb/applications**
+- cp otbapp_* /OTB-7.4.0-Linux64/lib/otb/applications
+- cp lib* /OTB-7.4.0-Linux64/lib
+- cp bin/* /OTB-7.4.0-Linux64/bin
 
 ## Check
 Установка переменных окружения перед запуском команды классификации:
