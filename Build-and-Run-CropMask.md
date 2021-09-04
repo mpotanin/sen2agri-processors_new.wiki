@@ -64,7 +64,7 @@ Check that python3.x is installed and alias is correct, run: `python --version`
 
 ## Check
 - `. /home/ubuntu/OTB-7.4.0-Linux64/otbenv.profile`
-- `otbcli_CropMaskImageClassifier` - help info of app must be printed
+- `otbcli_CropMaskImageClassifier -help` - app help info must be printed
 
 # Convert L2A .jp2 files to .tif files
 Нужно запустить скрипт, который конвертирует данные из Jpeg2000 в GeoTIFF.
