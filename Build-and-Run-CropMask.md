@@ -12,6 +12,7 @@
 - `sudo apt install python3.8`
 - `nano ~/.bash_aliases` (add line "alias python=python3", save and exit nano)
 - `source ~/.bash_aliases`
+- `sudo update-alternatives --install /usr/bin/python python /usr/bin/python3 10`
 
 Check that python3.x is installed and alias is correct, run: `python --version`
 
