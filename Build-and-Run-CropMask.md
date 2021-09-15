@@ -4,7 +4,7 @@
 
 ### Ubuntu Server 18.04 LTS, x64-bit(x86)
 
-### python 3.x
+### python 3.8
 - `sudo apt update`
 - `sudo apt install software-properties-common`
 - `sudo add-apt-repository ppa:deadsnakes/ppa`
@@ -16,6 +16,16 @@
 - `sudo update-alternatives --install /usr/bin/python3 python3 /usr/bin/python3.8 10`
 
 Check that python3.8 is installed and alias is correct, run: `python --version`
+
+### pip, python-dev
+- `sudo apt install python3-pip`
+- `sudo apt install libpython3.8-dev`
+- `sudo apt-get install python-setuptools`
+- `sudo apt-get install -f`
+- `sudo dpkg --configure -a`
+- `sudo apt-get install -f`
+
+
 
 
 ### cmake3x
@@ -30,17 +40,11 @@ Check that python3.8 is installed and alias is correct, run: `python --version`
 
 ! Don't pay attention to warning: ModuleNotFoundError: No module named 'numpy' 
 
-## Install libraries (GDAL, boost, OpenGL  etc)
-- `sudo apt install python3-pip`
+## Install libraries (pip, numpy, GDAL, boost, OpenGL  etc)
 - `python -m pip install numpy`
-- `sudo apt-get install -f`
-- `sudo dpkg --configure -a`
-- `sudo apt-get install -f`
 - `sudo add-apt-repository ppa:ubuntugis/ppa`
 - `sudo apt-get install gdal-bin` (check gdal is installed ``gdalinfo --version``)
 - `sudo apt-get install libgdal-dev`
-- `sudo apt install libpython3.8-dev` (!specify actual python version)
-- `sudo apt-get install python-setuptools`
 - `export C_INCLUDE_PATH=/usr/include/gdal`
 - `export GDAL_DATA=/usr/share/gdal`
 - `export CPLUS_INCLUDE_PATH=/usr/include/gdal`
