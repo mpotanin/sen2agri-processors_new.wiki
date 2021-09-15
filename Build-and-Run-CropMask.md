@@ -13,7 +13,7 @@
 - `nano ~/.bash_aliases` (add two line: "alias python=python3.8" and "alias python3=python3.8", save and exit nano)
 - `source ~/.bash_aliases`
 - `sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.8 10`
-- `sudo update-alternatives --install /usr/bin/python3 python3 /usr/bin/python3.8 10`
+
 
 Check that python3.8 is installed and alias is correct, run: `python --version`
 
@@ -48,7 +48,7 @@ Check that python3.8 is installed and alias is correct, run: `python --version`
 - `export GDAL_DATA=/usr/share/gdal`
 - `export CPLUS_INCLUDE_PATH=/usr/include/gdal`
 - `gdalinfo --version`
-- **`python -m pip install GDAL==3.2.1`** (!specify GDAL version from gdalinfo)
+- **`python -m pip install GDAL==2.4.2`** (!specify GDAL version from gdalinfo)
 - `python -m pip install lxml`
 - `sudo apt-get install libgl1-mesa-dev` (OpenGL dev libs)
 - `sudo apt-get install freeglut3-dev` 
