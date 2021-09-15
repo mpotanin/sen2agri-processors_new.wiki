@@ -17,13 +17,14 @@
 
 Check that python3.8 is installed and alias is correct, run: `python --version`
 
-### pip, python-dev
+### pip, numpy, python-dev
 - `sudo apt install python3-pip`
 - `sudo apt install libpython3.8-dev`
 - `sudo apt-get install python-setuptools`
 - `sudo apt-get install -f`
 - `sudo dpkg --configure -a`
 - `sudo apt-get install -f`
+- `python -m pip install numpy`
 
 
 
@@ -40,7 +41,6 @@ Check that python3.8 is installed and alias is correct, run: `python --version`
 !!! Don't pay attention to warning: ModuleNotFoundError: No module named 'numpy' 
 
 ## Install libraries (pip, numpy, GDAL, boost, OpenGL  etc)
-- `python -m pip install numpy`
 - `sudo add-apt-repository ppa:ubuntugis/ppa`
 - `sudo apt-get install gdal-bin` (check gdal is installed ``gdalinfo --version``)
 - `sudo apt-get install libgdal-dev`
