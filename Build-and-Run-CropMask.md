@@ -57,7 +57,7 @@ Check that python3.8 is installed and alias is correct, run: `python --version`
 ## Clone and Build
 - `cd /home/ubuntu`
 - `git clone https://github.com/mpotanin/sen2agri-processors_new`
-- `. /home/ubuntu/OTB-7.4.0-Linux64/otbenv.profile` (sets PATH and path for cmake)
+- `. ~/OTB-7.4.0-Linux64/otbenv.profile` (sets PATH and path for cmake)
 - `cd sen2agri-processors_new`
 - `cmake ./CMakeLists.txt`
 - `make`
