@@ -10,11 +10,12 @@
 - `sudo add-apt-repository ppa:deadsnakes/ppa`
 - `sudo apt update`
 - `sudo apt install python3.8`
-- `nano ~/.bash_aliases` (add line "alias python=python3", save and exit nano)
+- `nano ~/.bash_aliases` (add two line: "alias python=python3.8" and "alias python3=python3.8", save and exit nano)
 - `source ~/.bash_aliases`
-- `sudo update-alternatives --install /usr/bin/python python /usr/bin/python3 10`
+- `sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.8 10`
+- `sudo update-alternatives --install /usr/bin/python3 python3 /usr/bin/python3.8 10`
 
-Check that python3.x is installed and alias is correct, run: `python --version`
+Check that python3.8 is installed and alias is correct, run: `python --version`
 
 
 ### cmake3x
