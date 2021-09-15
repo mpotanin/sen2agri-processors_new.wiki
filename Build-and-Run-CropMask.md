@@ -63,12 +63,12 @@ Check that python3.8 is installed and alias is correct, run: `python --version`
 - `make`
 
 ## Copy Artifacts into OTB folder:
-- `cp otbapp_* /home/ubuntu/OTB-7.4.0-Linux64/lib/otb/applications`
-- `cp lib* /home/ubuntu/OTB-7.4.0-Linux64/lib`
-- `cp bin/* /home/ubuntu/OTB-7.4.0-Linux64/bin`
+- `cp otbapp_* ~/OTB-7.4.0-Linux64/lib/otb/applications`
+- `cp lib* ~/OTB-7.4.0-Linux64/lib`
+- `cp bin/* ~/OTB-7.4.0-Linux64/bin`
 
 ## Check
-- `. /home/ubuntu/OTB-7.4.0-Linux64/otbenv.profile`
+- `. ~/OTB-7.4.0-Linux64/otbenv.profile`
 - `otbcli_CropMaskImageClassifier -help` - app help info must be printed
 
 # Convert L2A .jp2 files to .tif files
