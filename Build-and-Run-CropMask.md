@@ -38,7 +38,7 @@ Check that python3.8 is installed and alias is correct, run: `python --version`
 - `./OTB-7.4.0-Linux64.run`
 - `. ~/OTB-7.4.0-Linux64/otbenv.profile`
 
-! Don't pay attention to warning: ModuleNotFoundError: No module named 'numpy' 
+!!! Don't pay attention to warning: ModuleNotFoundError: No module named 'numpy' 
 
 ## Install libraries (pip, numpy, GDAL, boost, OpenGL  etc)
 - `python -m pip install numpy`
