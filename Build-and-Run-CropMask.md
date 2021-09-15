@@ -2,7 +2,7 @@
 
 ## Prerequisites 
 
-### Ubuntu-x64 >=18.x
+### Ubuntu Server 18.04 LTS, x64-bit(x86)
 
 ### python 3.x
 - `sudo apt update`
