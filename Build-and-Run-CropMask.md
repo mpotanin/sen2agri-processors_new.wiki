@@ -35,7 +35,7 @@ Check that python3.8 is installed and alias is correct, run: `python --version`
 ### Orfeo ToolBox 7.4.0
 - `curl https://www.orfeo-toolbox.org/packages/OTB-7.4.0-Linux64.run --output OTB-7.4.0-Linux64.run`
 - `chmod +x ~/OTB-7.4.0-Linux64.run`
-- `.~/OTB-7.4.0-Linux64.run`
+- `./OTB-7.4.0-Linux64.run`
 - `. ~/OTB-7.4.0-Linux64/otbenv.profile`
 
 ! Don't pay attention to warning: ModuleNotFoundError: No module named 'numpy' 
