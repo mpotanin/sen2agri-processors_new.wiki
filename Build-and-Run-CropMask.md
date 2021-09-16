@@ -26,17 +26,14 @@ Check that python3.8 is installed and alias is correct, run: `python --version`
 - `sudo apt-get install -f`
 - `python -m pip install numpy`
 
-
-
-
 ### cmake3x
 - `sudo apt-get install cmake`
 - `sudo apt-get upgrade`
 
-### Orfeo ToolBox 7.4.0
-- `curl https://www.orfeo-toolbox.org/packages/OTB-7.4.0-Linux64.run --output OTB-7.4.0-Linux64.run`
-- `chmod +x ~/OTB-7.4.0-Linux64.run`
-- `./OTB-7.4.0-Linux64.run`
+### Orfeo ToolBox 7.1.0
+- `curl https://www.orfeo-toolbox.org/packages/archives/OTB/OTB-7.1.0-Linux64.run --output OTB-7.1.0-Linux64.run`
+- `chmod +x ~/OTB-7.1.0-Linux64.run`
+- `./OTB-7.1.0-Linux64.run`
 
 !!! Don't pay attention to warning: ModuleNotFoundError: No module named 'numpy' 
 
@@ -57,26 +54,22 @@ Check that python3.8 is installed and alias is correct, run: `python --version`
 ## Clone and Build
 - `cd /home/ubuntu`
 - `git clone https://github.com/mpotanin/sen2agri-processors_new`
-- `. ~/OTB-7.4.0-Linux64/otbenv.profile` (sets PATH and path for cmake)
+- `. ~/OTB-7.1.0-Linux64/otbenv.profile` (sets PATH and path for cmake)
 - `cd sen2agri-processors_new`
 - `cmake ./CMakeLists.txt`
 - `make`
 
 ## Copy Artifacts into OTB folder:
-- `cp otbapp_* ~/OTB-7.4.0-Linux64/lib/otb/applications`
-- `cp lib* ~/OTB-7.4.0-Linux64/lib`
-- `cp bin/* ~/OTB-7.4.0-Linux64/bin`
+- `cp otbapp_* ~/OTB-7.1.0-Linux64/lib/otb/applications`
+- `cp lib* ~/OTB-7.1.0-Linux64/lib`
+- `cp bin/* ~/OTB-7.1.0-Linux64/bin`
 
 ## Check
-- `. ~/OTB-7.4.0-Linux64/otbenv.profile`
+- `. ~/OTB-7.1.0-Linux64/otbenv.profile`
 - `otbcli_CropMaskImageClassifier -help` - app help info must be printed
 
 # Convert L2A .jp2 files to .tif files
-Нужно запустить скрипт, который конвертирует данные из Jpeg2000 в GeoTIFF.
-- cd /home/mpotanin/sen2agri-processors_new/scripts
-- python convert2tiff.py -i /mnt/l2_data -o /mnt/l2_data_tiff -proc 7
-Пример конвертации данных с указанием интервала и списка тайлов:
-- python convert2tiff.py -i /mnt/l2_data -sd 20190501 -ed 20191031 -t 39UVB,39VVC -proc 7 -o /mnt/l2_data_tiff
+
 
 
 # Run CropMask python script
