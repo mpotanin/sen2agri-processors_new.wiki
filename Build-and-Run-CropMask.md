@@ -74,4 +74,11 @@ Check that python3.8 is installed and alias is correct, run: `python --version`
 
 
 # run_sen2agri python script
-- `python ~/dev/run_cropmask/run_sen2agri.py -i [INPUT_FOLDER] -o [OUTPUT_FOLDER] -refp [REFERENCE_JSON] -ntrees [NUMBER_OF_TREES] -mtd [MAX_TREE_DEPTH] -ratio [TRAIN_VS_VALIDATION_RATIO]`, где NUMBER_OF_TREES - количество деревьев в модели Random Forest (default=100), MAX_TREE_DEPTH -максимальная глубина дерева (default=15), TRAIN_VS_VALIDATION_RATIO - соотношение полигонов для обучения и валидации (default=0.75)
+- `python ~/dev/run_cropmask/run_sen2agri.py -i [INPUT_FOLDER] -o [OUTPUT_FOLDER] -refp [REFERENCE_JSON] -ntrees [NUMBER_OF_TREES] -mtd [MAX_TREE_DEPTH] -ratio [TRAIN_VS_VALIDATION_RATIO]`
+
+Где:
+- INPUT_FOLDER - папка с сконвертированными сценами
+- OUTPUT_FOLDER - папка с выходными результатами
+- NUMBER_OF_TREES - количество деревьев в модели Random Forest (default=100)
+- MAX_TREE_DEPTH -максимальная глубина дерева (default=15)
+- TRAIN_VS_VALIDATION_RATIO - соотношение полигонов для обучения и валидации (default=0.75)
