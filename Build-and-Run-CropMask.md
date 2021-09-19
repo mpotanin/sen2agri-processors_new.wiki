@@ -71,7 +71,7 @@ Check that python3.8 is installed and alias is correct, run: `python --version`
 # Convert L2A .jp2 files to .tif files
 - `. ~/OTB-7.1.0-Linux64/otbenv.profile`
 - `python ~/dev/run_cropmask/aws2scihub.py -i [INPUT_FOLDER] -p [CPU_COUNT]`
-
+Примечание: значение параметра **-p** можно задать константой (1, 2, 3 ...) или в виде выражения: CPU_COUNT + 1, CPU_COUNT - 2, ...
 
 # run_sen2agri python script
 - `python ~/dev/run_cropmask/run_sen2agri.py -i [INPUT_FOLDER] -o [OUTPUT_FOLDER] -refp [REFERENCE_JSON] -ntrees [NUMBER_OF_TREES] -mtd [MAX_TREE_DEPTH] -ratio [TRAIN_VS_VALIDATION_RATIO]`
