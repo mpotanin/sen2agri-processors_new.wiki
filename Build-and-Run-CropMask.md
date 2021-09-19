@@ -74,7 +74,7 @@ Check that python3.8 is installed and alias is correct, run: `python --version`
 
 
 # run_sen2agri python script
-- `python ~/dev/run_cropmask/run_sen2agri.py -i [INPUT_FOLDER] -o [OUTPUT_FOLDER] -refp [REFERENCE_JSON] -ntrees [NUMBER_OF_TREES] -mtd [MAX_TREE_DEPTH] -ratio [TRAIN_VS_VALIDATION_RATIO]`
+- `python ~/dev/run_cropmask/run_sen2agri.py **-i [INPUT_FOLDER] -o [OUTPUT_FOLDER] -refp [REFERENCE_JSON]** -ntrees [NUMBER_OF_TREES] -mtd [MAX_TREE_DEPTH] -ratio [TRAIN_VS_VALIDATION_RATIO]`
 
 Где:
 - INPUT_FOLDER - папка с сконвертированными сценами
