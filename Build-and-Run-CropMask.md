@@ -2,7 +2,7 @@
 
 ## Prerequisites 
 
-### Ubuntu Server 18.04 LTS, x64-bit(x86)
+### **Ubuntu Server 18.04 LTS, x64-bit(x86)**
 
 ### python 3.8
 - `sudo apt update`
@@ -68,13 +68,19 @@ Check that python3.8 is installed and alias is correct, run: `python --version`
 - `. ~/OTB-7.1.0-Linux64/otbenv.profile`
 - `otbcli_CropMaskImageClassifier -help` - app help info must be printed
 
-# Convert L2A .jp2 files to .tif files
-- `. ~/OTB-7.1.0-Linux64/otbenv.profile`
-- `python ~/dev/run_cropmask/aws2scihub.py -i [INPUT_FOLDER] -p [CPU_COUNT]`
+
+
+# Convert AWS format to SciHub format +.jp2 to .tif files:  
+- `cd ~`
+- `git clone https://github.com/mpotanin/common_utils`
+- `git clone https://github.com/mpotanin/run_cropmask`
+- `export PYTHONPATH=~`
+- `python ~/run_cropmask/aws2scihub.py -i [INPUT_FOLDER] -p [CPU_COUNT] -skip aws_to_scihub`
 
 Примечание: значение параметра **-p** можно задать константой (1, 2, 3 ...) или в виде выражения: CPU_COUNT + 1, CPU_COUNT - 2, ...
 
 # run_sen2agri python script
+- `. ~/OTB-7.1.0-Linux64/otbenv.profile`
 - `python ~/dev/run_cropmask/run_sen2agri.py -i [INPUT_FOLDER] -o [OUTPUT_FOLDER] -refp [REFERENCE_JSON] -ntrees [NUMBER_OF_TREES] -mtd [MAX_TREE_DEPTH] -ratio [TRAIN_VS_VALIDATION_RATIO]`
 
 Где:
