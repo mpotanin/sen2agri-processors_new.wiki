@@ -52,7 +52,7 @@ Check that python3.8 is installed and alias is correct, run: `python --version`
 - `sudo apt-get install libboost-all-dev`
 
 ## Clone and Build
-- `cd /home/ubuntu`
+- `cd ~`
 - `git clone https://github.com/mpotanin/sen2agri-processors_new`
 - `. ~/OTB-7.1.0-Linux64/otbenv.profile` (sets PATH and path for cmake)
 - `cd sen2agri-processors_new`
