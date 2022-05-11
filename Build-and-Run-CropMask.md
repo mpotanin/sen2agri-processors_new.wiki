@@ -24,6 +24,7 @@ Check that python3.8 is installed and alias is correct, run: `python --version`
 - `sudo apt-get install -f`
 - `sudo dpkg --configure -a`
 - `sudo apt-get install -f`
+- `python -m pip install Cython`
 - `python -m pip install numpy`
 
 ### cmake3x
