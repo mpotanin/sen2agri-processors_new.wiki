@@ -51,6 +51,7 @@ Check that python3.8 is installed and alias is correct, run: `python --version`
 - `sudo apt-get install libgl1-mesa-dev` (OpenGL dev libs)
 - `sudo apt-get install freeglut3-dev` 
 - `sudo apt-get install libboost-all-dev`
+- `python -m pip install psutil`
 
 ## Clone and Build
 - `cd ~`
